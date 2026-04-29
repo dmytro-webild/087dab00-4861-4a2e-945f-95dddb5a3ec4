@@ -11,8 +11,8 @@ import { Nunito_Sans } from "next/font/google";
 
 
 export const metadata: Metadata = {
-  title: 'Campus CEOs | Student Marketplace & Growth Hub',
-  description: 'Empowering student entrepreneurs to sell more and reach thousands of campus buyers. Join the premier student marketplace in Nigeria.',
+  title: 'Campus CEOs | Student Marketplace',
+  description: 'Empowering student entrepreneurs to sell more and reach thousands of students across campuses.',
   openGraph: {
     "title": "Campus CEOs",
     "description": "The go-to marketplace for student vendors.",

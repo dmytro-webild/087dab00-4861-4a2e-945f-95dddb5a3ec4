@@ -30,21 +30,13 @@ export default function LandingPage() {
       <NavbarStyleApple
       navItems={[
         {
-          name: "Home",
-          id: "/",
-        },
+          name: "Home",          id: "/"},
         {
-          name: "Shop",
-          id: "/shop",
-        },
+          name: "Shop",          id: "/shop"},
         {
-          name: "Vendor Signup",
-          id: "/signup",
-        },
+          name: "Vendor Signup",          id: "/signup"},
         {
-          name: "About",
-          id: "/about",
-        },
+          name: "About",          id: "/about"},
       ]}
       brandName="Campus CEOs"
     />
@@ -53,102 +45,57 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardTestimonial
       background={{
-        variant: "gradient-bars",
-      }}
+        variant: "gradient-bars"}}
       title="Sell More. Reach Thousands of Students."
       description="The premier student-to-student marketplace. Join hundreds of vendors and start scaling your business today."
       testimonials={[
         {
-          name: "Sarah O.",
-          handle: "@sarah_fashion",
-          testimonial: "Campus CEOs doubled my orders in just two weeks!",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-black-student-does-homework-cozy-coffee-shop_273609-44478.jpg?_wi=1",
-        },
+          name: "Sarah O.",          handle: "@sarah_fashion",          testimonial: "Campus CEOs doubled my orders in just two weeks!",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-black-student-does-homework-cozy-coffee-shop_273609-44478.jpg"},
         {
-          name: "Tunde K.",
-          handle: "@tunde_tech",
-          testimonial: "The best platform for student vendors to reach real buyers.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-caucasian-man-working-as-manager-retail-boutique-amazed-surprised-looking-up-pointing-with-fingers-raised-arms_839833-16852.jpg",
-        },
+          name: "Tunde K.",          handle: "@tunde_tech",          testimonial: "The best platform for student vendors to reach real buyers.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/young-caucasian-man-working-as-manager-retail-boutique-amazed-surprised-looking-up-pointing-with-fingers-raised-arms_839833-16852.jpg"},
         {
-          name: "Amaka B.",
-          handle: "@amaka_glow",
-          testimonial: "Super easy to set up and get visibility instantly.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-with-brushes_23-2147611454.jpg",
-        },
+          name: "Amaka B.",          handle: "@amaka_glow",          testimonial: "Super easy to set up and get visibility instantly.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-with-brushes_23-2147611454.jpg"},
         {
-          name: "John M.",
-          handle: "@john_books",
-          testimonial: "Connecting with campus customers has never been simpler.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smart-girl-taking-book-from-shelf_1098-1054.jpg",
-        },
+          name: "John M.",          handle: "@john_books",          testimonial: "Connecting with campus customers has never been simpler.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/smart-girl-taking-book-from-shelf_1098-1054.jpg"},
         {
-          name: "Chidi E.",
-          handle: "@chidi_prints",
-          testimonial: "The reach I get across campus is unmatched.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-young-african-man-wearing-denim-jacket-white-t-shirt-sitting-cozy-cafe-holding-newspaper-reading-world-news_273609-1842.jpg",
-        },
+          name: "Chidi E.",          handle: "@chidi_prints",          testimonial: "The reach I get across campus is unmatched.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/handsome-young-african-man-wearing-denim-jacket-white-t-shirt-sitting-cozy-cafe-holding-newspaper-reading-world-news_273609-1842.jpg"},
       ]}
       buttons={[
         {
-          text: "Become a Vendor",
-          href: "/signup",
-        },
+          text: "Become a Vendor",          href: "/signup"},
         {
-          text: "Start Shopping",
-          href: "/shop",
-        },
+          text: "Start Shopping",          href: "/shop"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/women-organising-clothing-thrift-store_23-2150952341.jpg?_wi=1"
+      imageSrc="http://img.b2bpic.net/free-photo/women-organising-clothing-thrift-store_23-2150952341.jpg"
       imageAlt="Campus CEOs student community"
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/glad-student-has-curly-hair-holds-notebook-uses-mobile-phone-surfing-internet-reads-ideas-project-dressed-casually-poses-outdoors_273609-55627.jpg",
-          alt: "Student user avatar",
-        },
+          src: "http://img.b2bpic.net/free-photo/glad-student-has-curly-hair-holds-notebook-uses-mobile-phone-surfing-internet-reads-ideas-project-dressed-casually-poses-outdoors_273609-55627.jpg",          alt: "Student user avatar"},
         {
-          src: "http://img.b2bpic.net/free-photo/front-view-attractive-female-blue-shirt-dress-holding-yellow-files-using-phone-blue_140725-23908.jpg",
-          alt: "Student user avatar",
-        },
+          src: "http://img.b2bpic.net/free-photo/front-view-attractive-female-blue-shirt-dress-holding-yellow-files-using-phone-blue_140725-23908.jpg",          alt: "Student user avatar"},
         {
-          src: "http://img.b2bpic.net/free-photo/sad-young-female-student-wearing-glasses-bandana-headphones-around-neck-holding-note-pads-looking-camera-stretching-mobile-phone-out-towards-camera-isolated-olive-green-background_141793-137775.jpg",
-          alt: "Student user avatar",
-        },
+          src: "http://img.b2bpic.net/free-photo/sad-young-female-student-wearing-glasses-bandana-headphones-around-neck-holding-note-pads-looking-camera-stretching-mobile-phone-out-towards-camera-isolated-olive-green-background_141793-137775.jpg",          alt: "Student user avatar"},
         {
-          src: "http://img.b2bpic.net/free-photo/front-view-female-student-black-jacket-wearing-backpack-holding-file-copybook-using-phone-blue-wall-college-university-lessons_140725-43320.jpg",
-          alt: "Student user avatar",
-        },
+          src: "http://img.b2bpic.net/free-photo/front-view-female-student-black-jacket-wearing-backpack-holding-file-copybook-using-phone-blue-wall-college-university-lessons_140725-43320.jpg",          alt: "Student user avatar"},
         {
-          src: "http://img.b2bpic.net/free-photo/young-student-working-assignment_23-2149257238.jpg",
-          alt: "Student user avatar",
-        },
+          src: "http://img.b2bpic.net/free-photo/young-student-working-assignment_23-2149257238.jpg",          alt: "Student user avatar"},
       ]}
       marqueeItems={[
         {
-          type: "text",
-          text: "Over 500+ Active Vendors",
-        },
+          type: "text",          text: "Over 500+ Active Vendors"},
         {
-          type: "text",
-          text: "Daily Campus Deals",
-        },
+          type: "text",          text: "Daily Campus Deals"},
         {
-          type: "text",
-          text: "100% Secure Payments",
-        },
+          type: "text",          text: "100% Secure Payments"},
         {
-          type: "text",
-          text: "Fast Campus Delivery",
-        },
+          type: "text",          text: "Fast Campus Delivery"},
         {
-          type: "text",
-          text: "Join the Student Hub",
-        },
+          type: "text",          text: "Join the Student Hub"},
       ]}
     />
   </div>
@@ -160,49 +107,31 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Massive Reach",
-          description: "Get your products in front of thousands of active students.",
-          icon: Users,
+          title: "Massive Reach",          description: "Get your products in front of thousands of active students.",          icon: Users,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/online-workshop-demontration-beauty-products_259150-60059.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/online-workshop-demontration-beauty-products_259150-60059.jpg"},
             {
-              imageSrc: "http://img.b2bpic.net/free-vector/conversion-optimization_23-2148026993.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-vector/conversion-optimization_23-2148026993.jpg"},
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/women-organising-clothing-thrift-store_23-2150952341.jpg?_wi=2",
-          imageAlt: "digital business growth chart",
         },
         {
-          title: "Daily Promotions",
-          description: "Strategic marketing in multiple campus WhatsApp groups.",
-          icon: Volume2,
+          title: "Daily Promotions",          description: "Strategic marketing in multiple campus WhatsApp groups.",          icon: Volume2,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/computer-dark-room-with-graphs-screen_169016-57447.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/computer-dark-room-with-graphs-screen_169016-57447.jpg"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/woman-sitting-bed-with-laptop-phone_23-2148751554.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/woman-sitting-bed-with-laptop-phone_23-2148751554.jpg"},
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/three-young-perspective-startupers-sitting-modern-light-library-meeting-talking-about-new-project-looking-though-details-work-having-productive-day-friends-atmosphere_176420-8294.jpg",
-          imageAlt: "digital business growth chart",
         },
         {
-          title: "Payment Integration",
-          description: "Secure, instant payments via Paystack and Flutterwave.",
-          icon: CreditCard,
+          title: "Payment Integration",          description: "Secure, instant payments via Paystack and Flutterwave.",          icon: CreditCard,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/selling-plant-online-woman-holding-pot-plant-using-laptop_1150-26624.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/selling-plant-online-woman-holding-pot-plant-using-laptop_1150-26624.jpg"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-beautician-long-haired-cute-beaitician-conducting-online-beauty-workshop_259150-60085.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/young-beautician-long-haired-cute-beaitician-conducting-online-beauty-workshop_259150-60085.jpg"},
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-black-student-does-homework-cozy-coffee-shop_273609-44478.jpg?_wi=2",
-          imageAlt: "digital business growth chart",
         },
       ]}
       title="Why Campus CEOs?"
@@ -217,22 +146,12 @@ export default function LandingPage() {
       useInvertedBackground={true}
       plans={[
         {
-          id: "monthly",
-          badge: "Most Popular",
-          price: "₦2,000",
-          subtitle: "Monthly Vendor Fee",
-          buttons: [
+          id: "monthly",          badge: "Most Popular",          price: "₦2,000",          subtitle: "Monthly Vendor Fee",          buttons: [
             {
-              text: "Register Now",
-              href: "/signup",
-            },
+              text: "Register Now",              href: "/signup"},
           ],
           features: [
-            "Daily Promo Access",
-            "WhatsApp Orders",
-            "Profile Dashboard",
-            "Priority Support",
-          ],
+            "Daily Promo Access",            "WhatsApp Orders",            "Profile Dashboard",            "Priority Support"],
         },
       ]}
       title="Start Your Journey"
@@ -247,20 +166,11 @@ export default function LandingPage() {
       tag="Growing Fast"
       metrics={[
         {
-          id: "m1",
-          value: "1000+",
-          description: "Student Vendors",
-        },
+          id: "m1",          value: "1000+",          description: "Student Vendors"},
         {
-          id: "m2",
-          value: "50,000+",
-          description: "Transactions",
-        },
+          id: "m2",          value: "50,000+",          description: "Transactions"},
         {
-          id: "m3",
-          value: "20",
-          description: "Campuses Covered",
-        },
+          id: "m3",          value: "20",          description: "Campuses Covered"},
       ]}
       metricsAnimation="slide-up"
     />
@@ -270,8 +180,7 @@ export default function LandingPage() {
       <ContactSplit
       useInvertedBackground={false}
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       title="Ready to Grow?"
       description="Have questions? Chat with our team directly on WhatsApp or leave your email below."
       imageSrc="http://img.b2bpic.net/free-photo/3d-low-poly-abstract-background-with-connecting-lines-dots_1048-11673.jpg"
@@ -286,29 +195,19 @@ export default function LandingPage() {
       logoText="Campus CEOs"
       columns={[
         {
-          title: "Platform",
-          items: [
+          title: "Platform",          items: [
             {
-              label: "Shop",
-              href: "/shop",
-            },
+              label: "Shop",              href: "/shop"},
             {
-              label: "Become a Vendor",
-              href: "/signup",
-            },
+              label: "Become a Vendor",              href: "/signup"},
           ],
         },
         {
-          title: "Company",
-          items: [
+          title: "Company",          items: [
             {
-              label: "About Us",
-              href: "/about",
-            },
+              label: "About Us",              href: "/about"},
             {
-              label: "Contact",
-              href: "/contact",
-            },
+              label: "Contact",              href: "/contact"},
           ],
         },
       ]}
