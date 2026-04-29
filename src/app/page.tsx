@@ -63,7 +63,7 @@ export default function LandingPage() {
           handle: "@sarah_fashion",
           testimonial: "Campus CEOs doubled my orders in just two weeks!",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-black-student-does-homework-cozy-coffee-shop_273609-44478.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-black-student-does-homework-cozy-coffee-shop_273609-44478.jpg?_wi=1",
         },
         {
           name: "Tunde K.",
@@ -104,7 +104,7 @@ export default function LandingPage() {
           href: "/shop",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/women-organising-clothing-thrift-store_23-2150952341.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/women-organising-clothing-thrift-store_23-2150952341.jpg?_wi=1"
       imageAlt="Campus CEOs student community"
       avatars={[
         {
@@ -171,7 +171,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-vector/conversion-optimization_23-2148026993.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/women-organising-clothing-thrift-store_23-2150952341.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/women-organising-clothing-thrift-store_23-2150952341.jpg?_wi=2",
           imageAlt: "digital business growth chart",
         },
         {
@@ -201,7 +201,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/young-beautician-long-haired-cute-beaitician-conducting-online-beauty-workshop_259150-60085.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-black-student-does-homework-cozy-coffee-shop_273609-44478.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-black-student-does-homework-cozy-coffee-shop_273609-44478.jpg?_wi=2",
           imageAlt: "digital business growth chart",
         },
       ]}
